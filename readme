@@ -1,0 +1,31 @@
+
+--- GRUPO DEVOPS 
+DESCARGAR LA DEPENDENCIAS  =      pip install -r requirements.txt
+Correr app = streamlit run Analisi.py
+
+
+### **Explicación de mejoras en el código:**
+
+ SUBAREA  - tiene que tener este si le quieres agregar hablar con devops
+✅ PROYECTO
+✅ NAME_REPO
+✅ DEFINITION_NAME
+✅ SOURCEBRANCH
+✅ BUILDNUMBER
+✅ STATUS
+✅ RESULT
+✅ STARTTIME
+✅ FINISHTIME
+✅ QUEUETIME
+✅ AGENT
+✅ REQUESTEDFOR
+✅ FECHA_ACTUALIZACION
+
+
+✅ **Normaliza los nombres de las columnas** → Convierte todo a **mayúsculas** para evitar errores de formato.  
+✅ **Verifica que el archivo tenga todas las columnas necesarias** antes de procesarlo.  
+✅ **Incluye visualización de datos clave** como **errores, tiempos de espera y duración de ejecución.**  
+✅ **Agrega un resumen de fechas** mostrando el total de pipelines por día y la duración promedio.  
+✅ **Muestra los 10 pipelines que más y menos se demoraron** en ejecución.  
+
+Carga tu archivo nuevamente con esta versión y deberías obtener una visualización completa con métricas y datos detallados. 🚀📊
