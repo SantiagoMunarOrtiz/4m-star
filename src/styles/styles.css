@@ -1,0 +1,56 @@
+/* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f6;
+}
+
+/* Title */
+.title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #1e3a8a;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 2px solid #d1d5db;
+}
+
+/* Subheader */
+h2 {
+    font-size: 1.8rem;
+    color: #1e3a8a;
+    border-bottom: 1px solid #d1d5db;
+    padding-bottom: 10px;
+}
+
+/* Metrics */
+.metric {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.metric-label {
+    font-size: 1.2rem;
+    color: #4b5563;
+}
+
+.metric-value {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #1e3a8a;
+}
+
+/* DataFrames */
+.stDataFrame {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Sidebar */
+.css-1d391kg {
+    background-color: #1e3a8a;
+    color: #ffffff;
+}

@@ -1,0 +1,7 @@
+pandas
+streamlit
+openpyxl
+plotly
+matplotlib
+pyodbc
+python-dotenv
