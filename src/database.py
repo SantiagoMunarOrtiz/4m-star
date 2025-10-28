@@ -4,7 +4,7 @@ import streamlit as st
 
 def get_db_connection():
     connection_string = (
-        f"DRIVER={{ODBC Driver 18 for SQL Server}};"
+        f"DRIVER={{SQL Server}};"
         f"SERVER={os.environ.get('DJ_DB_JOB_MANAGER_HOST')};"
         f"DATABASE={os.environ.get('DJ_DB_JOB_MANAGER_NAME')};"
         f"UID={os.environ.get('DJ_DB_JOB_MANAGER_USER')};"
